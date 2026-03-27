@@ -1,0 +1,42 @@
+{
+  "defaultProviderId": "ollama",
+  "defaultModelId": "llama3.2:3b",
+  "providers": [
+    {
+      "id": "ollama",
+      "label": "Local Ollama",
+      "type": "ollama",
+      "baseUrl": "http://127.0.0.1:11434",
+      "defaultModelId": "llama3.2:3b",
+      "embeddingModel": "nomic-embed-text",
+      "models": [
+        {
+          "id": "llama3.2:3b",
+          "label": "Llama 3.2 3B"
+        },
+        {
+          "id": "qwen2.5:3b",
+          "label": "Qwen 2.5 3B"
+        }
+      ]
+    },
+    {
+      "id": "org-openai-local",
+      "label": "Org OpenAI-Compatible",
+      "type": "openai-compatible",
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "defaultModelId": "local-small-model",
+      "embeddingModel": "local-small-embedding-model",
+      "models": [
+        {
+          "id": "local-small-model",
+          "label": "Local Small Model"
+        }
+      ],
+      "headers": {}
+    }
+  ],
+  "storagePaths": {
+    "root": ".local-data"
+  }
+}
